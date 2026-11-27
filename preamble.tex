@@ -1,0 +1,29 @@
+\documentclass[a4paper,11pt,oneside]{report}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\setsansfont{Times New Roman}}{\setmainfont{Tinos}\setsansfont{Tinos}}
+\usepackage[indonesian]{babel}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=17pt,headsep=11pt]{geometry}
+\usepackage{longtable,tabularx,array,booktabs,enumitem,fancyhdr,titlesec,xcolor,hyperref,ragged2e}
+\definecolor{darkblue}{HTML}{153E55}
+\hypersetup{hidelinks,colorlinks=false,pdfauthor={LPTSI - Universitas Darussalam Gontor (DRAF)}}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.16}
+\setlist{topsep=4pt,itemsep=3pt,parsep=0pt}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\chaptername}{BAB}
+\titleformat{\chapter}[display]{\bfseries\normalfont\fontsize{13}{16}\selectfont}{BAB \thechapter}{5pt}{\fontsize{13}{16}\selectfont}
+\titlespacing*{\chapter}{0pt}{0pt}{16pt}
+\titleformat{\section}{\normalfont\bfseries\fontsize{11}{14}\selectfont}{\thesection}{.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\sloppy
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\fontsize{8.5}{10}\selectfont \docshort}
+\fancyhead[R]{\fontsize{8.5}{10}\selectfont DRAF - BELUM BERLAKU}
+\fancyfoot[L]{\fontsize{8.5}{10}\selectfont UNIDA Gontor - LPTSI}
+\fancyfoot[R]{\fontsize{8.5}{10}\selectfont Hal. \thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\docshort}{P14-02 / KEB / SMKI}
