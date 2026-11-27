@@ -3,8 +3,9 @@
 \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\setsansfont{Times New Roman}}{\setmainfont{Tinos}\setsansfont{Tinos}}
 \usepackage[indonesian]{babel}
 \usepackage{setspace}
+\usepackage{graphicx}
 \onehalfspacing
-\usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=17pt,headsep=11pt]{geometry}
+\usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=28pt,headsep=11pt]{geometry}
 \usepackage{longtable,tabularx,array,booktabs,enumitem,fancyhdr,titlesec,xcolor,hyperref,ragged2e}
 \definecolor{darkblue}{HTML}{153E55}
 \hypersetup{hidelinks,colorlinks=false,pdfauthor={LPTSI - Universitas Darussalam Gontor (DRAF)}}
@@ -21,7 +22,7 @@
 \titlespacing*{\section}{0pt}{12pt}{5pt}
 \sloppy
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\fontsize{8.5}{10}\selectfont \docshort}
+\fancyhead[L]{\raisebox{-0.25\height}{\includegraphics[height=0.75cm]{../common/assets/logo_lptsi.jpg}}\hspace{6pt}{\fontsize{8.5}{10}\selectfont \docshort}}
 \fancyhead[R]{\fontsize{8.5}{10}\selectfont DRAF - BELUM BERLAKU}
 \fancyfoot[L]{\fontsize{8.5}{10}\selectfont UNIDA Gontor - LPTSI}
 \fancyfoot[R]{\fontsize{8.5}{10}\selectfont Hal. \thepage}
